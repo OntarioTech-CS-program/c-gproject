@@ -1,0 +1,184 @@
+[remap]
+
+importer="MeshLibrary"
+importer_version=1
+type="MeshLibrary"
+uid="uid://bwu2w521fp34j"
+path="res://.godot/imported/tiles.fbx-c259c55e56f549f6626b3c5598aeeac9.res"
+
+[deps]
+
+source_file="res://assets/tiles/tiles.fbx"
+dest_files=["res://.godot/imported/tiles.fbx-c259c55e56f549f6626b3c5598aeeac9.res"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=true
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"meshes": {
+"CeilingColliderMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/CeilingColliderMesh_001.res",
+"save_to_file/path": "uid://elwt8ce2b5wi"
+},
+"CeilingMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/CeilingMesh_001.res",
+"save_to_file/path": "uid://dy4jgvuhpqmib"
+},
+"CornerColliderMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/CornerColliderMesh_001.res",
+"save_to_file/path": "uid://coh7lqjgsv6hm"
+},
+"CornerMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/CornerMesh_001.res",
+"save_to_file/path": "uid://cxb80oapdgfpf"
+},
+"DoorColliderMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/DoorColliderMesh_001.res",
+"save_to_file/path": "uid://bscjggfkllvpf"
+},
+"DoorHandleMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/DoorHandleMesh_001.res",
+"save_to_file/path": "uid://1w2etp6xkp1b"
+},
+"DoorMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/DoorMesh_001.res",
+"save_to_file/path": "uid://cug6f4ff84aja"
+},
+"DoorwayBackColliderMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/DoorwayBackColliderMesh_001.res",
+"save_to_file/path": "uid://cwkgfaiuuuutd"
+},
+"DoorwayBackMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/DoorwayBackMesh_001.res",
+"save_to_file/path": "uid://syds3303dsvb"
+},
+"DoorwayFrontColliderMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/DoorwayFrontColliderMesh_001.res",
+"save_to_file/path": "uid://bx4nb572uhm4t"
+},
+"DoorwayFrontMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/DoorwayFrontMesh_001.res",
+"save_to_file/path": "uid://b72fy8apuirhr"
+},
+"FloorColliderMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/FloorColliderMesh_001.res",
+"save_to_file/path": "uid://bkx28pincdldj"
+},
+"FloorMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/FloorMesh_001.res",
+"save_to_file/path": "uid://bne6tnxjus1qg"
+},
+"WallColliderMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/WallColliderMesh_001.res",
+"save_to_file/path": "uid://1irincox6u44"
+},
+"WallMesh_001": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/tiles/WallMesh_001.res",
+"save_to_file/path": "uid://jsf5412w5u7y"
+}
+}
+}
+fbx/importer=0
+fbx/allow_geometry_helper_nodes=false
+fbx/embedded_image_handling=1
+fbx/naming_version=2
