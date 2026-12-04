@@ -141,11 +141,13 @@ This lava lamp uses a combination of two unique shaders, the first being this wa
 
 It functions by offsetting the vertex positions of the mesh by the sin of the time value. This ensures a smooth wave across the whole thing, making the blobs of wax in the lava lamp appear moving and malleable. One other thing it adds is an offset amount, that adds to the time value. This ensures that the waves of each blob of wax start at a different point in the cycle, and don't appear in sync, creating a more natural looking effect. It also adds metallic, roughness, and specular values into the fragment section of the visual shader, allowing it to reflect light just like a piece of wax does in a lava lamp.
 
-The other shader used for this lava lamp was the transparent glass shader.
+The other shader used for this lava lamp was the transparent glass shader. Godot makes this easy: materials have the option to change the transparency setting to "alpha". Then, just by changing the A value of the colour, the material becomes semi-transparent. This also allows the metallicity and roughness of the material to be edited without losing the transparent glass-like effect. In order to make it seem more like glass, we kept the metallicity high and the roughness low.
 
 ### Texture Mapping
 <img width="662" height="479" alt="image" src="https://github.com/user-attachments/assets/51283b78-eddf-4450-a7c3-0911c655416e" />
 <img width="872" height="603" alt="image" src="https://github.com/user-attachments/assets/bee1f257-88ff-44f7-bf2e-25cc2a7736a0" />
 
 <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/ce1722fb-438f-40d5-a63f-e9587ebf2216" />
+
+Similar to how we applied textures to the barstool in our submission for the progression report, we also applied textures to pretty much every static object in the scene. The walls, doors, door handles, floors, ceilings, and furniture all use PBR textures sourced from ambientcg.com. Since we had already created a general-purpose shader previously, no changes to the actual shaders were necessary. Simply drop the color, normal, metallicity and rougness maps into their respective slots. In order for these to work properly, we had to be precise with UV mapping and texel density while creating the models. This was especially important for having the textures tile seamlessly.
 
