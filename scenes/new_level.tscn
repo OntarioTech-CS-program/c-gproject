@@ -17,6 +17,7 @@
 [ext_resource type="CompressedTexture3D" uid="uid://bye722kvbi1bd" path="res://warmlut.CUBE-s16.png" id="17_4h6dy"]
 [ext_resource type="MeshLibrary" uid="uid://v7ur4savw7ma" path="res://assets/tiles/mesh_library.tres" id="17_tbg52"]
 [ext_resource type="Texture2D" uid="uid://dfp3i3v0173qh" path="res://atlas.png" id="18_a18l6"]
+[ext_resource type="PackedScene" uid="uid://d2nuoy6ehht7c" path="res://assets/tiles/door.tscn" id="18_j7qw8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_x6h85"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -2389,8 +2390,52 @@ data = {
 "cells": PackedInt32Array(65535, 11, 1114113, 0, 11, 1114113, 0, 10, 1114113, 0, 9, 1114113, 0, 8, 1114113, 0, 7, 1114113, 65535, 9, 1114113, 65535, 10, 1114113, 65535, 8, 1114113, 65535, 7, 1114113, 65535, 6, 1114113, 65535, 5, 1114113, 65535, 4, 1114113, 0, 6, 1114113, 0, 5, 1114113, 0, 4, 1114113, 0, 3, 1114113, 65535, 3, 1114113, 65535, 2, 1114113, 0, 2, 1114113, 0, 1, 1114113, 0, 0, 1114113, 65535, 1, 1114113, 65535, 0, 1114113, 65535, 65535, 1114113, 65535, 65534, 1114113, 65535, 65533, 1114113, 65535, 65532, 1114113, 65535, 65531, 1114113, 65535, 65530, 1114113, 65535, 65529, 1114113, 0, 65532, 1114113, 0, 65533, 1114113, 0, 65534, 1114113, 0, 65535, 1114113, 0, 65531, 1114113, 0, 65530, 1114113, 0, 65529, 1114113, 0, 65528, 1114113, 0, 65527, 1114113, 65535, 65528, 1114113, 65535, 65527, 1114113, 65535, 65526, 1114113, 65535, 65525, 1114113, 0, 65525, 1114113, 0, 65524, 1114113, 0, 65526, 1114113, 65535, 65524, 1114113)
 }
 
-[node name="DoorMap" type="GridMap" parent="GridMaps" unique_id=1013736264]
-mesh_library = ExtResource("17_tbg52")
-data = {
-"cells": PackedInt32Array(1, 10, 1114118, 1, 7, 1114118, 1, 4, 1114118, 1, 1, 1114118, 1, 65534, 1114118, 1, 65531, 1114118, 1, 65528, 1114118, 1, 65525, 1114118, 65534, 65525, 1376262, 65534, 65528, 1376262, 65534, 65531, 1376262, 65534, 65534, 1376262, 65534, 1, 1376262, 65534, 4, 1376262, 65534, 7, 1376262, 65534, 10, 1376262)
-}
+[node name="Doors" type="Node3D" parent="." unique_id=2076961707]
+
+[node name="Door" parent="Doors" unique_id=1282062347 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -3, 0, 21)
+
+[node name="Door2" parent="Doors" unique_id=281425558 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -3, 0, 15)
+
+[node name="Door3" parent="Doors" unique_id=1064085964 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -3, 0, 9)
+
+[node name="Door4" parent="Doors" unique_id=1053028619 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -3, 0, 3)
+
+[node name="Door5" parent="Doors" unique_id=1260532827 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -3, 0, -3)
+
+[node name="Door6" parent="Doors" unique_id=885588348 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -3, 0, -9)
+
+[node name="Door7" parent="Doors" unique_id=603685193 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -3, 0, -15)
+
+[node name="Door8" parent="Doors" unique_id=625558654 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, -3, 0, -21)
+
+[node name="Door9" parent="Doors" unique_id=241131798 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, -21)
+
+[node name="Door10" parent="Doors" unique_id=1130721507 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, -15)
+
+[node name="Door11" parent="Doors" unique_id=1276528676 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, -9)
+
+[node name="Door12" parent="Doors" unique_id=95310770 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, -3)
+
+[node name="Door13" parent="Doors" unique_id=935005298 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, 3)
+
+[node name="Door14" parent="Doors" unique_id=745620118 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, 9)
+
+[node name="Door15" parent="Doors" unique_id=1587415913 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, 15)
+
+[node name="Door16" parent="Doors" unique_id=1681054902 instance=ExtResource("18_j7qw8")]
+transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, 21)
