@@ -18,6 +18,8 @@ Final Reflection: https://docs.google.com/document/d/1FfelJckQTWipXAXJjr5P_Qqu9y
 
 Project Progression Video Report: https://youtu.be/NJyrY1ymPZ8
 
+Final Video Report: https://youtu.be/3E5jZoCQYQI
+
 The textures for the PBR materials used in this project were sourced from: https://ambientcg.com/
 The PBR materials from the barstool were configured in Adobe Substance Painter
 Everything else was made by us!
