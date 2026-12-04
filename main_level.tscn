@@ -18,6 +18,8 @@
 [ext_resource type="CompressedTexture3D" uid="uid://b7b6fhdfo3ih8" path="res://bnwlut.CUBE-s16.png" id="16_e3ldi"]
 [ext_resource type="CompressedTexture3D" uid="uid://bye722kvbi1bd" path="res://warmlut.CUBE-s16.png" id="17_ah7fh"]
 [ext_resource type="Texture2D" uid="uid://dfp3i3v0173qh" path="res://atlas.png" id="18_ah7fh"]
+[ext_resource type="Shader" uid="uid://c3apbp614a62n" path="res://noiseorb.tres" id="19_x2wht"]
+[ext_resource type="Shader" uid="uid://boxmcxd6rkdh0" path="res://lava_lamp.tres" id="20_52es0"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_oeaww"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -5106,6 +5108,98 @@ animations = [{
 "speed": 20.0
 }]
 
+[sub_resource type="SphereMesh" id="SphereMesh_au778"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lvlfw"]
+render_priority = 0
+shader = ExtResource("19_x2wht")
+shader_parameter/Speed = 0.15
+shader_parameter/Waviness = 3.0
+shader_parameter/FloatParameter = 0.5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_08fmi"]
+top_radius = 0.05
+bottom_radius = 0.07
+height = 0.1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8m212"]
+top_radius = 0.05
+bottom_radius = 0.2
+height = 0.7
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_215db"]
+transparency = 1
+albedo_color = Color(0, 0.7737078, 0.8533031, 0.5058824)
+metallic = 0.4
+metallic_specular = 0.79
+roughness = 0.11
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_215db"]
+top_radius = 0.1
+bottom_radius = 0.2
+height = 0.3
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xjl4t"]
+top_radius = 0.2
+bottom_radius = 0.1
+height = 0.2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_52es0"]
+top_radius = 0.18
+bottom_radius = 0.1
+height = 0.1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7256s"]
+render_priority = 0
+shader = ExtResource("3_aonjr")
+shader_parameter/albedo = true
+shader_parameter/BaseColor = Color(0, 1.7773268, 1.865988, 1)
+shader_parameter/Metallic = 0.9430000447925
+shader_parameter/Roughness = 0.51600002451
+shader_parameter/Anistropy = 0.5
+shader_parameter/AnistropyFlow = Vector2(0, 1)
+shader_parameter/specular = false
+shader_parameter/SpecularColor = Color(1, 1, 1, 1)
+shader_parameter/SpecularPower = 4.0
+shader_parameter/diffuse = true
+shader_parameter/Wrap = true
+shader_parameter/WrapValue = 0.5
+shader_parameter/Rim = false
+shader_parameter/RimPower = 2.0
+shader_parameter/RimColor = Color(1, 1, 1, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_lvlfw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i8mpl"]
+render_priority = 0
+shader = ExtResource("20_52es0")
+shader_parameter/time_offset = 0.0
+shader_parameter/Waviness = 3.0
+shader_parameter/ColorParameter = Color(0.1196, 0.92, 0.27968, 1)
+shader_parameter/Metallic = 0.1
+shader_parameter/Roughness = 0.0
+shader_parameter/Specular = 0.5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3brdo"]
+render_priority = 0
+shader = ExtResource("20_52es0")
+shader_parameter/time_offset = 0.2
+shader_parameter/Waviness = 3.0
+shader_parameter/ColorParameter = Color(0.1196, 0.92, 0.27968, 1)
+shader_parameter/Metallic = 0.1
+shader_parameter/Roughness = 0.0
+shader_parameter/Specular = 0.5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_s8c5p"]
+render_priority = 0
+shader = ExtResource("20_52es0")
+shader_parameter/time_offset = 0.4
+shader_parameter/Waviness = 3.0
+shader_parameter/ColorParameter = Color(0.1196, 0.92, 0.27968, 1)
+shader_parameter/Metallic = 0.1
+shader_parameter/Roughness = 0.0
+shader_parameter/Specular = 0.5
+
 [node name="main_level" type="Node3D" unique_id=966508286]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1035611206]
@@ -5720,6 +5814,51 @@ offset_top = -414.22754
 offset_right = 373.6485
 offset_bottom = 373.6485
 color = Color(0, 0, 0, 1)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1249347700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.032372177, 0.075849235, 3.311798)
+mesh = SubResource("SphereMesh_au778")
+surface_material_override/0 = SubResource("ShaderMaterial_lvlfw")
+
+[node name="Lava Lamp" type="MeshInstance3D" parent="." unique_id=710965553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.87110317, 1.541471)
+mesh = SubResource("CylinderMesh_08fmi")
+surface_material_override/0 = SubResource("ShaderMaterial_aonjr")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Lava Lamp" unique_id=1124164036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.32678664, 0)
+mesh = SubResource("CylinderMesh_8m212")
+surface_material_override/0 = SubResource("StandardMaterial3D_215db")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Lava Lamp" unique_id=1444600836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0152758, 0)
+mesh = SubResource("CylinderMesh_215db")
+surface_material_override/0 = SubResource("ShaderMaterial_aonjr")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Lava Lamp" unique_id=983278656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.777123, 0)
+mesh = SubResource("CylinderMesh_xjl4t")
+surface_material_override/0 = SubResource("ShaderMaterial_aonjr")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Lava Lamp" unique_id=1634418701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7243985, 0)
+mesh = SubResource("CylinderMesh_52es0")
+surface_material_override/0 = SubResource("ShaderMaterial_7256s")
+
+[node name="wax" type="MeshInstance3D" parent="Lava Lamp" unique_id=441655127]
+transform = Transform3D(0.18, 0, 0, 0, 0.18, 0, 0, 0, 0.18, 0, -0.47934616, 0)
+mesh = SubResource("SphereMesh_lvlfw")
+surface_material_override/0 = SubResource("ShaderMaterial_i8mpl")
+
+[node name="wax2" type="MeshInstance3D" parent="Lava Lamp" unique_id=787639369]
+transform = Transform3D(0.065, 0, 0, 0, 0.065, 0, 0, 0, 0.065, -0.053830534, -0.28211153, 0)
+mesh = SubResource("SphereMesh_lvlfw")
+surface_material_override/0 = SubResource("ShaderMaterial_3brdo")
+
+[node name="wax3" type="MeshInstance3D" parent="Lava Lamp" unique_id=476702355]
+transform = Transform3D(0.065, 0, 0, 0, 0.065, 0, 0, 0, 0.065, 0.09720793, -0.5968069, 0.10380852)
+mesh = SubResource("SphereMesh_lvlfw")
+surface_material_override/0 = SubResource("ShaderMaterial_s8c5p")
 
 [connection signal="area_entered" from="environment/MeshInstance3D/area" to="player" method="_on_area_area_entered"]
 [connection signal="body_entered" from="environment/MeshInstance3D/area" to="player" method="_on_area_body_entered"]

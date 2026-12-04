@@ -1,0 +1,93 @@
+[gd_resource type="VisualShader" format=3 uid="uid://c3apbp614a62n"]
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_h31k3"]
+parameter_name = "FloatParameter"
+default_value_enabled = true
+default_value = 0.5
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_h31k3"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_0y811"]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_au778"]
+input_name = "uv"
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_t4u3n"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_n4dxe"]
+parameter_name = "Waviness"
+default_value_enabled = true
+default_value = 4.0
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_6g733"]
+operator = 3
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_4audb"]
+parameter_name = "Speed"
+default_value_enabled = true
+default_value = 0.5
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_h31k3"]
+input_name = "time"
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_yblpg"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_0y811"]
+function = 0
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_0y811"]
+input_name = "vertex"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_t4u3n"]
+seed = 1
+offset = Vector3(230.77, 0, 0)
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_au778"]
+noise = SubResource("FastNoiseLite_t4u3n")
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_au778"]
+texture = SubResource("NoiseTexture2D_au778")
+
+[sub_resource type="VisualShaderNodeUVFunc" id="VisualShaderNodeUVFunc_t4u3n"]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_6g733"]
+input_name = "normal"
+
+[resource]
+nodes/vertex/0/position = Vector2(-93.333336, -120)
+nodes/vertex/2/node = SubResource("VisualShaderNodeInput_h31k3")
+nodes/vertex/2/position = Vector2(-2413.3333, 866.6667)
+nodes/vertex/3/node = SubResource("VisualShaderNodeFloatFunc_0y811")
+nodes/vertex/3/position = Vector2(-1693.3334, 413.33334)
+nodes/vertex/4/node = SubResource("VisualShaderNodeInput_0y811")
+nodes/vertex/4/position = Vector2(-960, -253.33333)
+nodes/vertex/5/node = SubResource("VisualShaderNodeTexture_au778")
+nodes/vertex/5/position = Vector2(-1333.3334, -160)
+nodes/vertex/6/node = SubResource("VisualShaderNodeUVFunc_t4u3n")
+nodes/vertex/6/position = Vector2(-1706.6666, -53.333332)
+nodes/vertex/8/node = SubResource("VisualShaderNodeInput_6g733")
+nodes/vertex/8/position = Vector2(-1680, 186.66667)
+nodes/vertex/11/node = SubResource("VisualShaderNodeVectorOp_h31k3")
+nodes/vertex/11/position = Vector2(-1320, 320)
+nodes/vertex/12/node = SubResource("VisualShaderNodeVectorOp_0y811")
+nodes/vertex/12/position = Vector2(-413.33334, -200)
+nodes/vertex/14/node = SubResource("VisualShaderNodeInput_au778")
+nodes/vertex/14/position = Vector2(-1706.6666, -293.33334)
+nodes/vertex/15/node = SubResource("VisualShaderNodeVectorOp_t4u3n")
+nodes/vertex/15/position = Vector2(-1080, 26.666666)
+nodes/vertex/16/node = SubResource("VisualShaderNodeFloatParameter_n4dxe")
+nodes/vertex/16/position = Vector2(-1093.3334, 386.66666)
+nodes/vertex/18/node = SubResource("VisualShaderNodeVectorOp_6g733")
+nodes/vertex/18/position = Vector2(-733.3333, 146.66667)
+nodes/vertex/19/node = SubResource("VisualShaderNodeFloatParameter_4audb")
+nodes/vertex/19/position = Vector2(-2533.3333, 440)
+nodes/vertex/20/node = SubResource("VisualShaderNodeFloatOp_yblpg")
+nodes/vertex/20/position = Vector2(-1960, 253.33333)
+nodes/vertex/connections = PackedInt32Array(8, 0, 11, 0, 3, 0, 11, 1, 4, 0, 12, 0, 12, 0, 0, 0, 2, 0, 3, 0, 5, 0, 15, 0, 6, 0, 5, 0, 8, 0, 15, 1, 16, 0, 18, 1, 15, 0, 18, 0, 18, 0, 12, 1, 19, 0, 20, 0, 2, 0, 20, 1, 20, 0, 6, 2)
+nodes/fragment/0/position = Vector2(413.33334, 146.66667)
+nodes/fragment/2/node = SubResource("VisualShaderNodeFloatParameter_h31k3")
+nodes/fragment/2/position = Vector2(53.333332, 146.66667)
+nodes/fragment/connections = PackedInt32Array(2, 0, 0, 1)
