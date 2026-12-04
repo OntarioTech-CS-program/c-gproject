@@ -2457,6 +2457,6 @@ transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -
 [node name="Door16" parent="Doors" unique_id=1681054902 instance=ExtResource("18_j7qw8")]
 transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, 21)
 
-[node name="Sphere" type="MeshInstance3D" parent="." unique_id=1532452639]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0650444, 0)
+[node name="FerroOrb" type="MeshInstance3D" parent="." unique_id=1532452639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0047566295, 1.0717187, 0.0074418783)
 mesh = SubResource("SphereMesh_0sqs7")
