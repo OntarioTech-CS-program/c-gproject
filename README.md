@@ -120,15 +120,31 @@ Additional parameters such as AnimationSpeed, SpikeSharpness, SpikeHeight, BaseR
 <img width="648" height="437" alt="image" src="https://github.com/user-attachments/assets/9f66e7ee-8fca-439d-affc-181f1c4b4fe7" />
 <img width="680" height="322" alt="image" src="https://github.com/user-attachments/assets/57199696-5795-448f-b371-2cc5a514278d" />
 
-This effect uses a scrolling noise texture to add offsets to the vertex positions of the orb. This functions similarly to the wave vertex shader, but in order to make it work in all directions, it applies the offset in the direction of the surface's normals, meaning it can work on any model!. 
+This effect uses a scrolling noise texture to add offsets to the vertex positions of the orb. This functions similarly to the wave vertex shader, but in order to make it work in all directions, it applies the offset in the direction of the surface's normals, meaning it can work on any model. This effect is a great addition because the movement and uniqueness draws the player's attention, clearly letting them know that it is an important object for them to collect. It also stays consistent with the theme of mesmerizing and mysterious objects in a liminal space.
 
 ### Godot Particles
 <img width="350" height="398" alt="image" src="https://github.com/user-attachments/assets/56c99267-d740-47bb-ad59-be70377f2e6f" />
-
-
-
+Godot's particle system was used to make this particle effect. Unfortunately, Godot does not have as robust of a particle system as unity does, but it still has all the features necessary to make an effect like this. The meshes of these particle even have an emissive shader on them to draw attention and make this orb look more like TV static due to the glow. 
 
 ### Outline Shader
 <img width="574" height="501" alt="image" src="https://github.com/user-attachments/assets/4d0b54d9-0fb6-4c9c-bf25-0d99f585538f" />
+
+This effect was created using a stencil shader to make a smaller mesh render in front of a larger one. This effect goes one step further, however. Normally, just changing the order in which these two meshes render would cause the larger mesh to be seen through transparent textures, so for this effect, we made sure that it doesn't render wherever the inner mesh does. This outline is great for highlighting important interactable objects such as this orb.
+
+### Lava lamp Shaders
+
+<img width="424" height="406" alt="image" src="https://github.com/user-attachments/assets/2c2cadd3-a5a3-48c5-b9dc-fdda98543f63" />
+
+This lava lamp uses a combination of two unique shaders, the first being this wavy vertex shader:
+
+<img width="695" height="370" alt="image" src="https://github.com/user-attachments/assets/96913791-c51b-4bc0-b2a9-ce610bddbed1" />
+
+It functions by offsetting the vertex positions of the mesh by the sin of the time value. This ensures a smooth wave across the whole thing, making the blobs of wax in the lava lamp appear moving and malleable. One other thing it adds is an offset amount, that adds to the time value. This ensures that the waves of each blob of wax start at a different point in the cycle, and don't appear in sync, creating a more natural looking effect. It also adds metallic, roughness, and specular values into the fragment section of the visual shader, allowing it to reflect light just like a piece of wax does in a lava lamp.
+
+The other shader used for this lava lamp was the transparent glass shader.
+
+### Texture Mapping
+<img width="662" height="479" alt="image" src="https://github.com/user-attachments/assets/51283b78-eddf-4450-a7c3-0911c655416e" />
+<img width="872" height="603" alt="image" src="https://github.com/user-attachments/assets/bee1f257-88ff-44f7-bf2e-25cc2a7736a0" />
 
 
