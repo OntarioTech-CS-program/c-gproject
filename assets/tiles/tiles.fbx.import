@@ -3,7 +3,7 @@
 importer="MeshLibrary"
 importer_version=1
 type="MeshLibrary"
-uid="uid://bwu2w521fp34j"
+uid="uid://c2gmr6gtq5mx3"
 path="res://.godot/imported/tiles.fbx-c259c55e56f549f6626b3c5598aeeac9.res"
 
 [deps]
@@ -40,6 +40,38 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={
+"materials": {
+"CeilingMaterial": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/tiles/CeilingMaterial.tres",
+"use_external/path": "uid://b2aje66l7uuio"
+},
+"DoorMaterial": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/tiles/DoorMaterial.tres",
+"use_external/path": "uid://ch7q6utyl2iri"
+},
+"FloorMaterial": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/tiles/FloorMaterial.tres",
+"use_external/path": "uid://kkya23mxnpg4"
+},
+"FrameMaterial": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/tiles/FrameMaterial.tres",
+"use_external/path": "uid://defvytgconj5l"
+},
+"HandleMaterial": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/tiles/HandleMaterial.tres",
+"use_external/path": "uid://8j3y48haddqd"
+},
+"WallMaterial": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/tiles/WallMaterial.tres",
+"use_external/path": "uid://dyxkq17c1ct8c"
+}
+},
 "meshes": {
 "CeilingColliderMesh_001": {
 "generate/lightmap_uv": 0,
@@ -48,7 +80,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/CeilingColliderMesh_001.res",
-"save_to_file/path": "uid://elwt8ce2b5wi"
+"save_to_file/path": "uid://btpelh075t2m4"
 },
 "CeilingMesh_001": {
 "generate/lightmap_uv": 0,
@@ -57,7 +89,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/CeilingMesh_001.res",
-"save_to_file/path": "uid://dy4jgvuhpqmib"
+"save_to_file/path": "uid://cjrv85r7vcm1"
 },
 "CornerColliderMesh_001": {
 "generate/lightmap_uv": 0,
@@ -66,7 +98,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/CornerColliderMesh_001.res",
-"save_to_file/path": "uid://coh7lqjgsv6hm"
+"save_to_file/path": "uid://bbchy6k6b7xr"
 },
 "CornerMesh_001": {
 "generate/lightmap_uv": 0,
@@ -75,7 +107,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/CornerMesh_001.res",
-"save_to_file/path": "uid://cxb80oapdgfpf"
+"save_to_file/path": "uid://dbh8s10u7go8u"
 },
 "DoorColliderMesh_001": {
 "generate/lightmap_uv": 0,
@@ -84,16 +116,16 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/DoorColliderMesh_001.res",
-"save_to_file/path": "uid://bscjggfkllvpf"
+"save_to_file/path": "uid://mao0unkv3815"
 },
-"DoorHandleMesh_001": {
+"DoorHandleMesh_002": {
 "generate/lightmap_uv": 0,
 "generate/lods": 0,
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://assets/tiles/DoorHandleMesh_001.res",
-"save_to_file/path": "uid://1w2etp6xkp1b"
+"save_to_file/fallback_path": "res://assets/tiles/DoorHandleMesh_002.res",
+"save_to_file/path": "uid://c5vujsi1dfwoq"
 },
 "DoorMesh_001": {
 "generate/lightmap_uv": 0,
@@ -102,7 +134,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/DoorMesh_001.res",
-"save_to_file/path": "uid://cug6f4ff84aja"
+"save_to_file/path": "uid://4fhm80iak2jw"
 },
 "DoorwayBackColliderMesh_001": {
 "generate/lightmap_uv": 0,
@@ -111,7 +143,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/DoorwayBackColliderMesh_001.res",
-"save_to_file/path": "uid://cwkgfaiuuuutd"
+"save_to_file/path": "uid://bclemkggwian4"
 },
 "DoorwayBackMesh_001": {
 "generate/lightmap_uv": 0,
@@ -120,7 +152,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/DoorwayBackMesh_001.res",
-"save_to_file/path": "uid://syds3303dsvb"
+"save_to_file/path": "uid://pta8gp0bxyu"
 },
 "DoorwayFrontColliderMesh_001": {
 "generate/lightmap_uv": 0,
@@ -129,7 +161,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/DoorwayFrontColliderMesh_001.res",
-"save_to_file/path": "uid://bx4nb572uhm4t"
+"save_to_file/path": "uid://bylvxud0f7xwr"
 },
 "DoorwayFrontMesh_001": {
 "generate/lightmap_uv": 0,
@@ -138,7 +170,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/DoorwayFrontMesh_001.res",
-"save_to_file/path": "uid://b72fy8apuirhr"
+"save_to_file/path": "uid://hgr2wxr0cvnw"
 },
 "FloorColliderMesh_001": {
 "generate/lightmap_uv": 0,
@@ -147,7 +179,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/FloorColliderMesh_001.res",
-"save_to_file/path": "uid://bkx28pincdldj"
+"save_to_file/path": "uid://sauk6nhjk7ik"
 },
 "FloorMesh_001": {
 "generate/lightmap_uv": 0,
@@ -156,7 +188,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/FloorMesh_001.res",
-"save_to_file/path": "uid://bne6tnxjus1qg"
+"save_to_file/path": "uid://clp4ccuwefqr2"
 },
 "WallColliderMesh_001": {
 "generate/lightmap_uv": 0,
@@ -165,7 +197,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/WallColliderMesh_001.res",
-"save_to_file/path": "uid://1irincox6u44"
+"save_to_file/path": "uid://dici7upi1mp7e"
 },
 "WallMesh_001": {
 "generate/lightmap_uv": 0,
@@ -174,7 +206,7 @@ _subresources={
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/tiles/WallMesh_001.res",
-"save_to_file/path": "uid://jsf5412w5u7y"
+"save_to_file/path": "uid://cj7qjcddxnxce"
 }
 }
 }

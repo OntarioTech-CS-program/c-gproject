@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://kkya23mxnpg4"]
+
+[ext_resource type="Texture2D" uid="uid://dheyglf83qsm8" path="res://assets/tiles/test_texture.jpg" id="1_uvqs5"]
+
+[resource]
+resource_name = "FloorMaterial"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_uvqs5")
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.0
