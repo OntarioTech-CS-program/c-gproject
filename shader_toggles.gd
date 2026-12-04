@@ -11,6 +11,7 @@ extends Node
 @export var color_corrections: Array[CompressedTexture3D]
 @export var environment : WorldEnvironment
 @export var color_number := 0
+@export var noiseorb_materials : Array[Material]
 
 var ambient = true
 # Called when the node enters the scene tree for the first time.
@@ -56,4 +57,7 @@ func _process(_delta: float) -> void:
 		if color_number == color_corrections.size():
 			color_number = 0
 		environment.environment.adjustment_color_correction = color_corrections[color_number]
+	if Input.is_action_just_pressed("7"):
+		for material in noiseorb_materials:
+			material.set_shader_parameter("on",!material.get_shader_parameter("on"))
 		

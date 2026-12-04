@@ -5114,6 +5114,7 @@ animations = [{
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lvlfw"]
 render_priority = 0
 shader = ExtResource("19_x2wht")
+shader_parameter/on = true
 shader_parameter/Speed = 0.15
 shader_parameter/Waviness = 3.0
 shader_parameter/FloatParameter = 0.5
@@ -5231,7 +5232,8 @@ shader_parameter/Specular = 0.5
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_4iufo"]
 render_priority = 0
 shader = ExtResource("21_08fmi")
-shader_parameter/ColorParameter2 = Color(1, 1, 1, 1)
+shader_parameter/basecolor = Color(0.2107, 0.33497, 0.43, 1)
+shader_parameter/linecolor = Color(0.045359995, 0.81, 0.032400016, 1)
 shader_parameter/Lines = 0.0
 
 [node name="main_level" type="Node3D" unique_id=966508286]
@@ -5854,8 +5856,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.032372177, 0.075849235, 3.
 mesh = SubResource("SphereMesh_au778")
 surface_material_override/0 = SubResource("ShaderMaterial_lvlfw")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1869134460]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9091609, 0, 0)
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1869134460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2941277, 0.075849235, 3.311798)
 mesh = SubResource("SphereMesh_215db")
 surface_material_override/0 = SubResource("StandardMaterial3D_4iufo")
 
