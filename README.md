@@ -147,4 +147,5 @@ The other shader used for this lava lamp was the transparent glass shader.
 <img width="662" height="479" alt="image" src="https://github.com/user-attachments/assets/51283b78-eddf-4450-a7c3-0911c655416e" />
 <img width="872" height="603" alt="image" src="https://github.com/user-attachments/assets/bee1f257-88ff-44f7-bf2e-25cc2a7736a0" />
 
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/ce1722fb-438f-40d5-a63f-e9587ebf2216" />
 
