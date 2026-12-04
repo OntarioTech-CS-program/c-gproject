@@ -18,6 +18,7 @@
 [ext_resource type="MeshLibrary" uid="uid://v7ur4savw7ma" path="res://assets/tiles/mesh_library.tres" id="17_tbg52"]
 [ext_resource type="Texture2D" uid="uid://dfp3i3v0173qh" path="res://atlas.png" id="18_a18l6"]
 [ext_resource type="PackedScene" uid="uid://d2nuoy6ehht7c" path="res://assets/tiles/door.tscn" id="18_j7qw8"]
+[ext_resource type="Shader" uid="uid://rttlabpeyb50" path="res://assets/ferrofluid.tres" id="19_rsl64"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_x6h85"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -2306,7 +2307,23 @@ animations = [{
 "speed": 20.0
 }]
 
-[node name="new_level" type="Node3D" unique_id=1667549551]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_73kc0"]
+render_priority = 0
+shader = ExtResource("19_rsl64")
+shader_parameter/BaseRadius = 0.285
+shader_parameter/PoleDensity = 12.0
+shader_parameter/AnimationSpeed = 0.005
+shader_parameter/SpikeSharpness = 2.5
+shader_parameter/SpikeHeight = 0.35
+
+[sub_resource type="SphereMesh" id="SphereMesh_0sqs7"]
+material = SubResource("ShaderMaterial_73kc0")
+radius = 1.0
+height = 2.0
+radial_segments = 128
+rings = 64
+
+[node name="NewLevel" type="Node3D" unique_id=1667549551]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=539936717]
 environment = SubResource("Environment_twutw")
@@ -2439,3 +2456,7 @@ transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -
 
 [node name="Door16" parent="Doors" unique_id=1681054902 instance=ExtResource("18_j7qw8")]
 transform = Transform3D(1.3113416e-07, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, -1.3113416e-07, -5.7320566e-15, 3, 0, 21)
+
+[node name="Sphere" type="MeshInstance3D" parent="." unique_id=1532452639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0650444, 0)
+mesh = SubResource("SphereMesh_0sqs7")
