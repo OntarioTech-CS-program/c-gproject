@@ -45,6 +45,9 @@ default_value = 25.0
 [sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_xa87q"]
 operator = 2
 
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_l44ft"]
+input_name = "time"
+
 [sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_b4o23"]
 parameter_name = "basecolor"
 default_value_enabled = true
@@ -59,13 +62,15 @@ op_type = 2
 
 [resource]
 nodes/fragment/2/node = SubResource("VisualShaderNodeInput_tqea7")
-nodes/fragment/2/position = Vector2(-2293.3333, 893.3333)
+nodes/fragment/2/position = Vector2(-2693.3333, 800)
 nodes/fragment/3/node = SubResource("VisualShaderNodeFloatParameter_2qjf0")
 nodes/fragment/3/position = Vector2(-2226.6667, 600)
 nodes/fragment/4/node = SubResource("VisualShaderNodeVectorDecompose_slrlk")
 nodes/fragment/4/position = Vector2(-1853.3334, 773.3333)
 nodes/fragment/5/node = SubResource("VisualShaderNodeFloatOp_xa87q")
 nodes/fragment/5/position = Vector2(-1586.6666, 586.6667)
+nodes/fragment/6/node = SubResource("VisualShaderNodeInput_l44ft")
+nodes/fragment/6/position = Vector2(-1773.3334, 426.66666)
 nodes/fragment/7/node = SubResource("VisualShaderNodeColorParameter_b4o23")
 nodes/fragment/7/position = Vector2(-373.33334, 546.6667)
 nodes/fragment/8/node = SubResource("VisualShaderNodeFloatFunc_qwdea")

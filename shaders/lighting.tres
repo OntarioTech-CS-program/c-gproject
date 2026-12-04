@@ -56,6 +56,23 @@ parameter_name = "AnistropyFlow"
 default_value_enabled = true
 default_value = Vector2(0, 1)
 
+[sub_resource type="VisualShaderNodeBooleanParameter" id="VisualShaderNodeBooleanParameter_3qo0n"]
+parameter_name = "normals"
+default_value_enabled = true
+default_value = true
+
+[sub_resource type="VisualShaderNodeSwitch" id="VisualShaderNodeSwitch_af24x"]
+default_input_values = [0, false, 1, Quaternion(1, 1, 1, 1), 2, Quaternion(0, 0, 0, 0)]
+op_type = 5
+
+[sub_resource type="VisualShaderNodeSwitch" id="VisualShaderNodeSwitch_q805i"]
+default_input_values = [0, false, 1, Quaternion(1, 1, 1, 1), 2, Quaternion(1, 10, 1, 1)]
+op_type = 5
+
+[sub_resource type="VisualShaderNodeSwitch" id="VisualShaderNodeSwitch_r1rlk"]
+default_input_values = [0, false, 1, Quaternion(1, 1, 1, 1), 2, Quaternion(0, 0, 0, 0)]
+op_type = 5
+
 [sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_5l37j"]
 source = 5
 
@@ -295,7 +312,15 @@ nodes/fragment/20/node = SubResource("VisualShaderNodeFloatParameter_af24x")
 nodes/fragment/20/position = Vector2(626.6667, 853.3333)
 nodes/fragment/21/node = SubResource("VisualShaderNodeVec2Parameter_q805i")
 nodes/fragment/21/position = Vector2(1173.3334, 840)
-nodes/fragment/connections = PackedInt32Array(5, 0, 4, 0, 7, 0, 3, 2, 8, 0, 3, 0, 2, 0, 9, 0, 3, 0, 9, 1, 9, 0, 4, 1, 6, 0, 4, 2, 4, 0, 0, 0, 12, 0, 15, 2, 11, 0, 14, 2, 10, 0, 13, 2, 13, 0, 0, 9, 17, 0, 18, 0, 15, 0, 18, 1, 18, 0, 0, 3, 16, 0, 19, 0, 14, 0, 19, 1, 19, 0, 0, 2, 20, 0, 0, 15, 21, 0, 0, 16)
+nodes/fragment/22/node = SubResource("VisualShaderNodeBooleanParameter_3qo0n")
+nodes/fragment/22/position = Vector2(933.3333, -106.666664)
+nodes/fragment/23/node = SubResource("VisualShaderNodeSwitch_af24x")
+nodes/fragment/23/position = Vector2(1320, -120)
+nodes/fragment/24/node = SubResource("VisualShaderNodeSwitch_q805i")
+nodes/fragment/24/position = Vector2(1306.6666, 133.33333)
+nodes/fragment/25/node = SubResource("VisualShaderNodeSwitch_r1rlk")
+nodes/fragment/25/position = Vector2(1293.3334, 360)
+nodes/fragment/connections = PackedInt32Array(5, 0, 4, 0, 7, 0, 3, 2, 8, 0, 3, 0, 2, 0, 9, 0, 3, 0, 9, 1, 9, 0, 4, 1, 6, 0, 4, 2, 12, 0, 15, 2, 11, 0, 14, 2, 10, 0, 13, 2, 17, 0, 18, 0, 15, 0, 18, 1, 16, 0, 19, 0, 14, 0, 19, 1, 20, 0, 0, 15, 21, 0, 0, 16, 4, 0, 0, 0, 22, 0, 23, 0, 19, 0, 23, 1, 23, 0, 0, 2, 24, 0, 0, 3, 18, 0, 24, 1, 22, 0, 24, 0, 25, 0, 0, 9, 13, 0, 25, 1, 22, 0, 25, 0)
 nodes/light/0/position = Vector2(2000, 520)
 nodes/light/3/node = SubResource("VisualShaderNodeInput_5l37j")
 nodes/light/3/position = Vector2(-1000, 760)
