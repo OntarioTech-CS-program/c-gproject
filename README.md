@@ -14,7 +14,7 @@ Project Proposal: https://docs.google.com/document/d/1nY8wNJjN0V3iCF9_hjmiiyZWqw
 
 Project Progression Reflection: https://docs.google.com/document/d/1ZLY-dAUMpGcXDongo00kzRv0cSQDzoidylNby9VjsXA/edit?tab=t.0
 
-Video Report:
+Project Progression Video Report:
 https://youtu.be/NJyrY1ymPZ8
 
 ## Base
@@ -102,3 +102,9 @@ This effect was applied to the barstool model in Substance Painter and exported 
 ![App Screenshot](unnamed(19).png)
 
 Our implementation of metallic and roughness mapping both differ from the one in class, because it also multiplies the sampled value by a float. This means that the same shader can both be applied to objects with and without metallic and roughness maps, while still being able to modify their metallic and roughness values for all surfaces, or even modify the values from the maps. Again, this effect was also applied to the barstool model in Substance Painter. Metallicity and roughness mapping allows for precise control of these attributes beyond a slider or a simple algorithm. These make the object look more realistic, which contributes to our overall goal of realism.
+### Ferrofluid Effect
+![App Screenshot](unnamed(20).png)
+
+This effect works by taking the mesh's vertex posisitions and multiplying them by time (with a different coefficient for their x, y, and z values). Then, it takes the resulting vector and applies it as the UV for a noise texture. We take one channel from the noise texture to make it a scalar, then run it through Godot's SmoothStep node.
+The SmoothStep node returns 0 when the the input is below edge0 (0.55) and 1 when the input is above edge1 (0.8). The SmoothStep node is what turns the noise into the exaggerated spikes in the resulting effect. The final result is achieved my multiplying the original vertex positions by the result from SmoothStep.
+Additional parameters such as AnimationSpeed, SpikeSharpness, SpikeHeight, BaseRadius, and PoleDensity are factored in throughout the shader in order to make it customizable in engine. These are just floats that are used as modifiers between steps of the calculation. They are relatively self-explanatory and are not fundamental to the final effect.
